@@ -13,13 +13,18 @@
   <div class="timeline" style="margin-top:36px">
     <div class="tl-item">
       <div class="date">Completed</div>
-      <h3>Work-Integrated Learning (WIL) Trainee</h3>
-      <p class="org">Data Science Academy — MICT SETA WIL placement · AgriTech Java 21 / Spring Boot backend</p>
+      <h3>Work-Integrated Learning (WIL) Trainee — AgriTech Command Center</h3>
+      <p class="org">Data Science Academy (MICT SETA WIL placement) · Tshwane University of Technology — Industry Project WOC316 (6 months, June–November 2026) · Supervisor: Arehone Matodzi</p>
       <ul>
-        <li>Designed a multi-tier solution (React front end, REST API, PostgreSQL) with Spring Data JPA, Spring Security + JWT, Flyway migrations and OpenAPI docs.</li>
-        <li>Containerised with Docker Compose, added automated tests, Actuator health checks and GitHub Actions CI/CD.</li>
-        <li>Protected access with JWT authentication and role-based access; handled personal data with consent and encrypted document storage.</li>
-        <li>Built features for non-technical users with clear reports and error handling; documented workflows and met deadlines.</li>
+        <li><strong>Architecture:</strong> three-tier client–server app — React 18 / Vite PWA (presentation) → Java 21 / Spring Boot 4.1.1 REST API (logic) → PostgreSQL 18 (data), layered controller → service → repository design with full CRUD on all main entities.</li>
+        <li><strong>Database:</strong> 42 tables across accounts, marketplace, suppliers, finance, Business Builder, Expense Analysis, Export Readiness, notifications, privacy and AI; 8 Flyway-versioned migrations (V1–V8); normalised to 3NF/BCNF with documented snapshot denormalisation on orders for financial correctness.</li>
+        <li><strong>Security &amp; privacy:</strong> Spring Security + JWT (30-min access token, 14-day rotating refresh token), BCrypt password hashes, TOTP MFA option, 5-attempt login throttling (HTTP 429), role-based access (FARMER, BUYER, SUPPLIER, ADMIN), POPIA consent records, data export and deletion requests, encrypted document vault, audit log.</li>
+        <li><strong>Modules delivered:</strong> Farm Market (COD order lifecycle PENDING → CONFIRMED → DISPATCHED → DELIVERED → COMPLETED with 6-digit delivery code, ratings, disputes, group buying), Business Builder (personalised CIPC/SARS/VAT/UIF/COIDA checklist, compliance calendar with 30/7/1-day reminders, crop plan + 12-month cash-flow projection with Excel export), Expense Analysis (bank statement CSV/PDF/scan/photo upload with OCR, 80%+ auto-categorisation, cost per crop/hectare, lender CSV/Excel report), Export Readiness (8-stage PPECB workflow, readiness score, admin-reviewed change monitor), Market Insights (K-means/K-modes farmer segmentation).</li>
+        <li><strong>Supporting services:</strong> Python 3.12 FastAPI OCR document service (Tesseract), FastAPI segmentation service (scikit-learn), optional Python LangChain/LangGraph + Ollama Qwen 2.5 AI assistant with LangSmith tracing and grounded retrieval from PostgreSQL full-text.</li>
+        <li><strong>DevOps &amp; delivery:</strong> Docker Compose (multi-service stack), GitHub Actions CI/CD for AMD64/ARM64, Oracle Cloud Infrastructure (OCI) hosting, health checks via Spring Boot Actuator, PWA installable offline-friendly front end.</li>
+        <li><strong>Quality:</strong> JUnit 5 (17 backend test classes), Spring Boot integration tests against real PostgreSQL, 81 Python LangChain service tests, Node test runner for frontend logic, 74-endpoint API smoke test; 30/30 acceptance test cases passed; 49 normal GET endpoints in 0.0–0.8 s (cold first call 2.3 s, data export 8 s).</li>
+        <li><strong>Documentation &amp; presentation:</strong> class, sequence, state, activity and component diagrams; deployment manual; heuristic evaluation against Nielsen's 10 usability heuristics; field validation table; final project report (Phases 1–5).</li>
+        <li><strong>Links:</strong> <a href="http://84.8.135.181:8080/" target="_blank" rel="noopener">Live demo ↗</a> · <a href="http://84.8.135.181:8080/swagger-ui.html" target="_blank" rel="noopener">API docs ↗</a> · <a href="https://github.com/mastermind1632/agritech-end-to-end" target="_blank" rel="noopener">Source ↗</a></li>
       </ul>
     </div>
 
@@ -57,5 +62,6 @@
 
 <footer><div class="container">© 2026 Kgodiso Johannes Lebese</div></footer>
 <script src="assets/app.js"></script></body></html>
+
 
 
