@@ -1,0 +1,133 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Emergency Rescue App — Case Study — Kgodiso Johannes Lebese</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Emergency Rescue App — mission-critical SOS dispatching system with dual-interface design: citizen alert trigger + emergency-team coordination. Standalone Java backend, Vanilla JS frontend, Leaflet/OpenStreetMap, MediaRecorder voice, IBM Z-style identity layer.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<nav class="nav"><div class="container nav-inner">
+  <a class="brand" href="index.html"><span class="brand-mark">KL</span> Kgodiso Johannes Lebese</a>
+  <div class="nav-links">
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a class="active" href="projects.html">Portfolio</a>
+    <a href="experience.html">Experience</a>
+    <a href="achievements.html">Achievements</a>
+    <a href="education.html">Education</a>
+    <a class="btn btn-gold" href="assets/docs/Kgodiso_Lebese_CV.pdf" download>Download CV ⬇</a>
+  </div>
+</div></nav>
+
+<section><div class="container">
+  <div class="eyebrow">— Case Study</div>
+  <h2 class="section-title">🚨 Emergency Rescue App</h2>
+  <p class="section-sub">A mission-critical SOS dispatching system designed for rapid response during disasters. Dual-interface: citizens trigger alerts with live location + voice notes; emergency teams coordinate rescues in real time.</p>
+
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 30px">
+    <a class="btn btn-gold" href="https://emergency-rescue-web-app.onrender.com" target="_blank" rel="noopener">Live demo ↗</a>
+    <a class="btn btn-ghost" href="projects.html">← Back to all projects</a>
+  </div>
+
+  <div class="grid g2">
+    <div class="card">
+      <h3>🎯 The problem</h3>
+      <p style="color:#cbd5e1">During disasters, citizens need to send a precise, urgent alert with their location and a short voice description — quickly, on any phone. Emergency teams need to see those alerts on a map and coordinate dispatches in real time.</p>
+      <p style="color:#cbd5e1;margin-top:10px">Most existing tools are either citizen-only or admin-only. A practical system needs a <strong>dual-interface</strong> design: one screen for the citizen, one mission-control dashboard for the team.</p>
+    </div>
+    <div class="card">
+      <h3>👤 My role</h3>
+      <p style="color:#cbd5e1"><strong>Full-stack developer</strong> — designed and built:</p>
+      <ul style="list-style:none;display:grid;gap:6px;color:#cbd5e1;font-size:.9rem;margin-top:8px">
+        <li>▸ Standalone Java backend (strict core)</li>
+        <li>▸ Vanilla JS + HTML5 + CSS3 frontend</li>
+        <li>▸ Leaflet.js + OpenStreetMap live mapping</li>
+        <li>▸ MediaRecorder API + Base64 voice transfer</li>
+        <li>▸ IBM Z-style secure identity layer</li>
+        <li>▸ Admin mission-control dashboard</li>
+        <li>▸ Multi-device HTTPS deployment on Render</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">System diagrams</h3>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card">
+      <h4>1. Use case diagram</h4>
+      <p style="color:#cbd5e1;font-size:.9rem">Interactions between the different users and the system's core features — citizen triggers an SOS, admin receives and coordinates, voice note is captured, location is shared, dispatch status is updated.</p>
+    </div>
+    <div class="card">
+      <h4>2. Business process flow</h4>
+      <p style="color:#cbd5e1;font-size:.9rem">End-to-end flow from emergency detection → alert trigger → location + voice capture → admin receives → team dispatched → rescue resolved → status closed.</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">Architecture</h3>
+  <div class="card" style="margin-top:14px">
+    <pre style="color:#cbd5e1;font-size:.85rem;line-height:1.5;overflow-x:auto">
+Citizen (mobile / desktop browser)  ──HTTPS──▶  Standalone Java backend (strict core)
+Admin (mission control at /admin.html) ──HTTPS──▶         │
+                                                        ├──▶  Leaflet.js + OpenStreetMap (live coordinates)
+                                                        ├──▶  MediaRecorder voice notes (Base64 transfer)
+                                                        └──▶  IBM Z-style secure identity layer
+    </pre>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">Technology stack</h3>
+  <div class="card" style="margin-top:14px">
+    <ul style="list-style:none;display:grid;gap:8px;color:#cbd5e1;font-size:.92rem">
+      <li>▸ <strong>Backend:</strong> Standalone Java (strict core)</li>
+      <li>▸ <strong>Frontend:</strong> Vanilla JS, HTML5, CSS3</li>
+      <li>▸ <strong>Mapping:</strong> Leaflet.js &amp; OpenStreetMap</li>
+      <li>▸ <strong>Voice:</strong> MediaRecorder API &amp; Base64 transfer</li>
+      <li>▸ <strong>Security:</strong> IBM Z-style secure identity layer</li>
+    </ul>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">Quick start (local)</h3>
+  <div class="card" style="margin-top:14px">
+    <p style="color:#cbd5e1;font-size:.92rem;margin-bottom:10px">Ensure Java 17+ and Node.js are installed. Run <code>npm start</code> in the root directory. Access the app at <code>http://localhost:8096</code>.</p>
+    <pre style="color:#cbd5e1;font-size:.85rem;line-height:1.6;overflow-x:auto">
+# Local run
+npm start
+# App: http://localhost:8096
+
+# Admin mission control
+http://localhost:8096/admin.html
+    </pre>
+    <p style="color:#cbd5e1;font-size:.9rem;margin-top:10px">Full instructions are in the repository's <code>RUN_GUIDE.md</code>.</p>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">Online deployment (multi-device)</h3>
+  <div class="card" style="margin-top:14px">
+    <p style="color:#cbd5e1;font-size:.92rem">Follow <code>DEPLOY_GUIDE.md</code> to deploy to Render. The app will be live at <code>https://your-app-name.onrender.com</code>. Geolocation and microphones work over the secure HTTPS connection — so citizens on any phone can trigger an alert with live coordinates and a short voice note.</p>
+    <a class="btn btn-gold" style="margin-top:12px" href="https://emergency-rescue-web-app.onrender.com" target="_blank" rel="noopener">Open live app ↗</a>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">Admin access</h3>
+  <div class="card" style="margin-top:14px">
+    <p style="color:#cbd5e1;font-size:.92rem">Mission control dashboard at <code>/admin.html</code> — monitor coordinates, hear voice notes, and manage dispatch status in real time.</p>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">Lessons learned</h3>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card"><h4>Dual-interface design is essential</h4><p style="color:#cbd5e1;font-size:.9rem">Citizens and emergency teams need very different screens. Separating <code>/</code> (citizen) and <code>/admin.html</code> (mission control) kept both flows fast and uncluttered.</p></div>
+    <div class="card"><h4>Voice is faster than typing in an emergency</h4><p style="color:#cbd5e1;font-size:.9rem">MediaRecorder + Base64 transfer is simple and works on every modern mobile browser — no native app required.</p></div>
+    <div class="card"><h4>HTTPS is non-negotiable</h4><p style="color:#cbd5e1;font-size:.9rem">Geolocation and microphone APIs only work over HTTPS on mobile. Deploying to Render with TLS made multi-device testing real.</p></div>
+    <div class="card"><h4>Vanilla JS scales further than expected</h4><p style="color:#cbd5e1;font-size:.9rem">For a focused, mission-critical flow, vanilla JS + HTML5 + Leaflet is lighter and faster than a full framework — and easier to host anywhere.</p></div>
+  </div>
+
+  <div style="margin-top:36px;display:flex;gap:10px;flex-wrap:wrap">
+    <a class="btn btn-gold" href="https://emergency-rescue-web-app.onrender.com" target="_blank" rel="noopener">Live demo ↗</a>
+    <a class="btn btn-ghost" href="projects.html">← Back to all projects</a>
+  </div>
+</div></section>
+
+<footer><div class="container">© 2026 Kgodiso Johannes Lebese</div></footer>
+<script src="assets/app.js"></script>
+<script src="assets/api-bridge.js"></script>
+</body>
+</html>
