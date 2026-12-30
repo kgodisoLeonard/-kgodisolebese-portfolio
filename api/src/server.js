@@ -34,7 +34,7 @@ app.get('/api/docs/', (req, res) => {
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Portfolio API — Swagger</title>
+<title>Portfolio API â€” Swagger</title>
 <link rel="stylesheet" href="https://unpkg.com/swagger-ui-dist@5/swagger-ui.css">
 </head>
 <body>
