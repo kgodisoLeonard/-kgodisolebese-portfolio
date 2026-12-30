@@ -1,0 +1,160 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RekaLokal — Case Study — Kgodiso Johannes Lebese</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="RekaLokal — community-first marketplace built for the Geekulcha Annual Hackathon 2026. Voice-guided ordering, screen-reader friendly, My Wallet escrow, cash/card/wallet, POPIA-friendly, accessible dashboard, Farmer Hub, Home Gardens marketplace.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<nav class="nav"><div class="container nav-inner">
+  <a class="brand" href="index.html"><span class="brand-mark">KL</span> Kgodiso Johannes Lebese</a>
+  <div class="nav-links">
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a class="active" href="projects.html">Portfolio</a>
+    <a href="experience.html">Experience</a>
+    <a href="achievements.html">Achievements</a>
+    <a href="education.html">Education</a>
+    <a class="btn btn-gold" href="assets/docs/Kgodiso_Lebese_CV.pdf" download>Download CV ⬇</a>
+  </div>
+</div></nav>
+
+<section><div class="container">
+  <div class="eyebrow">— Case Study</div>
+  <h2 class="section-title">🌱 RekaLocal</h2>
+  <p class="section-sub">Local goods. Local services. Stronger communities. A community-first marketplace built for the Geekulcha Annual Hackathon 2026 — a digital bridge between customers and local sellers of food, goods and services, built so everyone can take part, whatever their ability.</p>
+
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 30px">
+    <a class="btn btn-gold" href="https://reka-loka-copy-85cd6dc3.base44.app" target="_blank" rel="noopener">Live demo ↗</a>
+    <a class="btn btn-ghost" href="projects.html">← Back to all projects</a>
+  </div>
+
+  <div class="grid g2">
+    <div class="card">
+      <h3>🎯 The problem</h3>
+      <p style="color:#cbd5e1">Great local goods and services are nearby, but market access isn't. Locals rely on foot traffic and word of mouth. Farmers and gardeners have surplus but no route to buyers. Many customers cannot reliably use image-heavy, visually-designed ordering apps. Many local sellers lack a simple way to accept secure digital payments.</p>
+      <p style="color:#cbd5e1;margin-top:10px">Locals with disabilities face an estimated 80–90% unemployment rate and are often locked out of mainstream gig and delivery platforms that assume a visual dashboard can be operated confidently. ~3.3 million people live with disabilities in SA (2022 Census); visual impairment is the single largest disability category nationally (~9.9%).</p>
+    </div>
+    <div class="card">
+      <h3>👤 My role</h3>
+      <p style="color:#cbd5e1"><strong>Full-stack developer</strong> — designed and built the platform with:</p>
+      <ul style="list-style:none;display:grid;gap:6px;color:#cbd5e1;font-size:.9rem;margin-top:8px">
+        <li>▸ React · TypeScript · Vite · Tailwind frontend</li>
+        <li>▸ Node.js · Express · JWT · bcrypt API</li>
+        <li>▸ PostgreSQL via Prisma</li>
+        <li>▸ My Wallet escrow ledger (Stripe Connect)</li>
+        <li>▸ Leaflet + OpenStreetMap live tracking</li>
+        <li>▸ Voice-guided ordering + screen-reader friendly UI</li>
+        <li>▸ Farmer Hub, Home Gardens marketplace, Nearby growers</li>
+        <li>▸ POPIA-friendly privacy &amp; security by design</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">What works in the demo today</h3>
+  <div class="card" style="margin-top:14px">
+    <ul style="list-style:none;display:grid;gap:6px;color:#cbd5e1;font-size:.9rem">
+      <li>✅ Discovery and local catalogue · Cart and checkout · Cash on delivery · Pay on collection</li>
+      <li>✅ My Wallet escrow payments · Customer registration and login · Local dashboard</li>
+      <li>✅ Pricing and stock controls · Order statuses · Customer order details · Order tracking map</li>
+      <li>✅ Farmer Hub and reservations · Home Gardens marketplace · Nearby growers (with consent)</li>
+    </ul>
+    <p style="color:#94a3b8;font-size:.85rem;margin-top:10px">Working demo (simulator): wallet release automation. Ready when keys are configured: Stripe cards, email receipts (SMTP).</p>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">User journey — from backyard garden to community table</h3>
+  <div class="card" style="margin-top:14px">
+    <ol style="color:#cbd5e1;font-size:.92rem;line-height:1.7;padding-left:18px">
+      <li><strong>Grows</strong> — Spinach, tomatoes and chillies in her backyard</li>
+      <li><strong>Lists</strong> — Creates a grower account and lists her harvest</li>
+      <li><strong>Discovered</strong> — Nearby customers share approximate location</li>
+      <li><strong>Reserved</strong> — A local business reserves veg for tomorrow's meals</li>
+      <li><strong>Ordered &amp; paid</strong> — Via app; cash, collection, card or My Wallet</li>
+      <li><strong>Tracked</strong> — Order followed to the community collection point</li>
+    </ol>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">My Wallet — payments held safely until delivery</h3>
+  <div class="card" style="margin-top:14px">
+    <p style="color:#cbd5e1;font-size:.92rem"><strong>Buyer:</strong> Pay securely into My Wallet · Funds held until delivery · Track order status live · Confirm receipt in one tap · Refund if item never arrives.</p>
+    <p style="color:#cbd5e1;font-size:.92rem;margin-top:8px"><strong>Local:</strong> Get paid for goods or services · Payment released after confirmation · No card machine needed · Protected from non-payment · Full payout history in the app.</p>
+    <p style="color:#94a3b8;font-size:.85rem;margin-top:10px">Every payment stays protected until the buyer confirms delivery.</p>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">Technology architecture</h3>
+  <div class="card" style="margin-top:14px">
+    <pre style="color:#cbd5e1;font-size:.85rem;line-height:1.6;overflow-x:auto">
+Users  ──▶  Frontend  ──▶  API  ──▶  Database
+           React       Node.js     PostgreSQL
+           TypeScript  Express     via Prisma
+           Vite        JWT
+           Tailwind    bcrypt
+
+Integrations:
+├── Leaflet + OpenStreetMap
+├── Stripe payments (optional)
+├── Nodemailer SMTP (optional)
+└── My Wallet ledger (Stripe Connect)
+
+Hosted on Render · HTTPS from production host · secrets in environment variables
+    </pre>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">Privacy and security by design</h3>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card">
+      <h4>Privacy controls</h4>
+      <ul style="list-style:none;display:grid;gap:6px;color:#cbd5e1;font-size:.9rem">
+        <li>▸ Location requested only with consent</li>
+        <li>▸ Home gardens shown approximately</li>
+        <li>▸ Tracking uses a delivery area, not a home address</li>
+        <li>▸ Passwords hashed with bcrypt</li>
+        <li>▸ Time-limited JWT tokens</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Security practices</h4>
+      <ul style="list-style:none;display:grid;gap:6px;color:#cbd5e1;font-size:.9rem">
+        <li>▸ Protected routes require authentication</li>
+        <li>▸ Locals limited to their own orders and catalogue</li>
+        <li>▸ Input validation on orders and coordinates</li>
+        <li>▸ Server-side pricing blocks price tampering</li>
+        <li>▸ Server-side wallet and Stripe verification; secrets in env vars</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">Accessibility-first design</h3>
+  <div class="card" style="margin-top:14px">
+    <ul style="list-style:none;display:grid;gap:8px;color:#cbd5e1;font-size:.92rem">
+      <li>▸ Voice-guided ordering — for customers who cannot reliably use image-heavy apps</li>
+      <li>▸ Screen-reader friendly — semantic landmarks + labels</li>
+      <li>▸ Audio price confirmation — hear the price before committing</li>
+      <li>▸ Accessible dashboard for locals — keyboard navigation and clear focus states</li>
+      <li>▸ Cash, card or wallet — payment method of choice, no card machine required</li>
+      <li>▸ Funds held till delivery — safe digital payments for locals who lack a card machine</li>
+    </ul>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">Lessons learned</h3>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card"><h4>Accessibility is a design constraint, not a feature</h4><p style="color:#cbd5e1;font-size:.9rem">Voice-guided ordering, screen-reader labels and audio price confirmation were designed in from the start — not bolted on after. They shape the whole ordering flow.</p></div>
+    <div class="card"><h4>Escrow changes trust</h4><p style="color:#cbd5e1;font-size:.9rem">Holding funds until delivery confirmation means the buyer is protected from non-delivery and the seller from non-payment — and no card machine is needed.</p></div>
+    <div class="card"><h4>Privacy by default</h4><p style="color:#cbd5e1;font-size:.9rem">Home gardens are shown approximately, tracking uses a delivery area, and location is only requested with consent. This keeps sellers safe while still letting buyers find them.</p></div>
+    <div class="card"><h4>Server-side pricing matters</h4><p style="color:#cbd5e1;font-size:.9rem">Prices and totals are calculated on the server — not trusted from the browser — so a buyer cannot tamper with the price before checkout.</p></div>
+  </div>
+
+  <div style="margin-top:36px;display:flex;gap:10px;flex-wrap:wrap">
+    <a class="btn btn-gold" href="https://reka-loka-copy-85cd6dc3.base44.app" target="_blank" rel="noopener">Live demo ↗</a>
+    <a class="btn btn-ghost" href="projects.html">← Back to all projects</a>
+  </div>
+</div></section>
+
+<footer><div class="container">© 2026 Kgodiso Johannes Lebese</div></footer>
+<script src="assets/app.js"></script>
+<script src="assets/api-bridge.js"></script>
+</body>
+</html>
