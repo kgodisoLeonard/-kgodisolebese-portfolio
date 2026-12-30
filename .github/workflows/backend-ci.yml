@@ -1,0 +1,47 @@
+﻿name: Backend CI
+
+on:
+  push:
+    branches: ["main"]
+    paths: ["backend/**", ".github/workflows/backend-ci.yml"]
+  pull_request:
+    paths: ["backend/**"]
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: portfolio
+          POSTGRES_PASSWORD: portfolio
+          POSTGRES_DB: portfolio
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U portfolio -d portfolio"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install backend deps
+        working-directory: backend
+        run: npm install
+      - name: Load schema + seed
+        run: PGPASSWORD=portfolio psql -h localhost -U portfolio -d portfolio -f backend/db/init.sql
+      - name: Start API
+        working-directory: backend
+        env:
+          PORT: 8090
+          DATABASE_URL: postgres://portfolio:portfolio@localhost:5432/portfolio
+        run: |
+          nohup node src/server.js > api.log 2>&1 &
+          sleep 3
+      - name: Run tests
+        working-directory: backend
+        run: npm test

@@ -168,7 +168,8 @@ WHERE NOT EXISTS (SELECT 1 FROM awards);
 INSERT INTO education (qualification, institution, period, note, file)
 SELECT * FROM (VALUES
   ('Diploma in Computer Science (NQF 6)', 'Tshwane University of Technology — Polokwane Campus', '2022 – 2026 (completed)', 'Distinctions: Discrete Structures 86%, Computing Fundamentals B 83%, Information Security 80%.', 'assets/docs/Academic_Transcript.pdf'),
-  ('National Senior Certificate', 'Mahlogedi High School', '2018', 'Sepedi 76%, English 69%, Mathematics 49%, Life Orientation 53%, Agricultural Science 71%, Life Sciences 49%, Physical Sciences 58%.', 'assets/docs/Matric_Results.pdf'),
+  ('National Senior Certificate', 'Mahlogedi High School', '2018', 'Sepedi 69% (Level 5), English 49% (Level 3), Mathematics 53% (Level 4), Life Orientation 71% (Level 6), Agricultural Science 49% (Level 3), Life Sciences 58% (Level 4), Physical Sciences 56% (Level 4).', 'assets/docs/Matric_Results.pdf'),
   ('Work-Integrated Learning Certificate', 'Data Science Academy — MICT SETA WIL placement', '2026', 'Certificate confirming completion of Work-Integrated Learning on the AgriTech Java 21 / Spring Boot backend.', 'assets/docs/WIL_Certificate.pdf')
 ) AS v(qualification, institution, period, note, file)
 WHERE NOT EXISTS (SELECT 1 FROM education);
+
