@@ -76,3 +76,26 @@ async function api(path){
   } catch(e){ return null; }
 }
 window.portfolioApi = api;
+
+// Lightbox for .proj-gallery images
+(function(){
+  function ensure() {
+    if (document.querySelector('.lightbox')) return;
+    const box = document.createElement('div');
+    box.className = 'lightbox';
+    box.innerHTML = '<img alt="">';
+    document.body.appendChild(box);
+    box.addEventListener('click', () => box.classList.remove('open'));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') box.classList.remove('open'); });
+  }
+  window.addEventListener('DOMContentLoaded', () => {
+    ensure();
+    document.querySelectorAll('.proj-gallery img').forEach(img => {
+      img.addEventListener('click', () => {
+        const box = document.querySelector('.lightbox');
+        box.querySelector('img').src = img.src;
+        box.classList.add('open');
+      });
+    });
+  });
+})();

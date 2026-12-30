@@ -105,3 +105,13 @@ footer a{color:var(--gold)}
 .math-bg .planet{position:absolute;right:-60px;top:8%;width:320px;height:320px;opacity:.45;animation:planetDrift 40s ease-in-out infinite}
 @keyframes planetDrift{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(-40px,30px) rotate(8deg)}}
 @media(max-width:700px){.math-bg .planet{width:190px;height:190px;right:-60px;top:3%}.math-bg .glyph{display:none}}
+
+/* PROJECT SCREENSHOT GALLERY */
+.proj-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px; padding: 0 22px 16px; }
+.proj-gallery img { width: 100%; border-radius: 10px; border: 1px solid var(--border); cursor: zoom-in; aspect-ratio: 16/9; object-fit: cover; transition: transform .2s; }
+.proj-gallery img:hover { transform: scale(1.03); border-color: var(--gold); }
+
+/* LIGHTBOX */
+.lightbox { position: fixed; inset: 0; z-index: 999; background: rgba(0,0,0,.88); display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out; }
+.lightbox.open { display: flex; }
+.lightbox img { max-width: 94vw; max-height: 94vh; border-radius: 14px; border: 1px solid var(--border); box-shadow: 0 30px 80px rgba(0,0,0,.6); }
