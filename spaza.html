@@ -1,0 +1,132 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Spaza to the World — Case Study — Kgodiso Johannes Lebese</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Spaza to the World — AI agent for spaza shop group buying, built for Node Engine 2026 (Agentic Finance). Spending mandates, escrow, hash-chained audit log, Kasi AI Studio in English, Sepedi, isiZulu, Setswana, Afrikaans and more.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<nav class="nav"><div class="container nav-inner">
+  <a class="brand" href="index.html"><span class="brand-mark">KL</span> Kgodiso Johannes Lebese</a>
+  <div class="nav-links">
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a class="active" href="projects.html">Portfolio</a>
+    <a href="experience.html">Experience</a>
+    <a href="achievements.html">Achievements</a>
+    <a href="education.html">Education</a>
+    <a class="btn btn-gold" href="assets/docs/Kgodiso_Lebese_CV.pdf" download>Download CV ⬇</a>
+  </div>
+</div></nav>
+
+<section><div class="container">
+  <div class="eyebrow">— Case Study</div>
+  <h2 class="section-title">🛒 Spaza to the World</h2>
+  <p class="section-sub">AI agent for spaza shop group buying — built for Node Engine 2026 (Agentic Finance). Spazas buy together like a wholesaler while keeping the money safe. Humans set the rules. The agent acts inside them. The ledger holds the money.</p>
+
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 30px">
+    <a class="btn btn-gold" href="https://kasiagentssquad.onrender.com" target="_blank" rel="noopener">Live demo ↗</a>
+    <a class="btn btn-ghost" href="https://youtu.be/sIxfYCZKyJc" target="_blank" rel="noopener">Watch demo video ↗</a>
+    <a class="btn btn-ghost" href="projects.html">← Back to all projects</a>
+  </div>
+
+  <div class="grid g2">
+    <div class="card">
+      <h3>🎯 The problem</h3>
+      <p style="color:#cbd5e1">Spaza owners usually buy alone, in small amounts, so they pay close to retail prices. They have no sales records, so they can't get credit for stock. Fake suppliers and fraud make buying in bulk risky.</p>
+      <p style="color:#cbd5e1;margin-top:10px">Kasi Agents Squad lets spazas buy together like a wholesaler while keeping the money safe.</p>
+    </div>
+    <div class="card">
+      <h3>👤 My role</h3>
+      <p style="color:#cbd5e1"><strong>Full-stack developer</strong> — designed and built:</p>
+      <ul style="list-style:none;display:grid;gap:6px;color:#cbd5e1;font-size:.9rem;margin-top:8px">
+        <li>▸ Detection from sales data — which shops are low on stock</li>
+        <li>▸ One bulk order drafted by the agent with a fair split</li>
+        <li>▸ Per-owner approval (each owner approves only their own share)</li>
+        <li>▸ Spending-mandate checks (cap, supplier, budget)</li>
+        <li>▸ Escrow — money locked until delivery is confirmed</li>
+        <li>▸ Kasi AI Studio multi-language (English, Sepedi, isiZulu, Setswana, Afrikaans…)</li>
+        <li>▸ Disputes with evidence packs + hash-chained audit log</li>
+        <li>▸ Trust centre · human rules · supplier view</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">How it works</h3>
+  <div class="card" style="margin-top:14px">
+    <ol style="color:#cbd5e1;font-size:.92rem;line-height:1.7;padding-left:18px">
+      <li><strong>Detect</strong> — sales data shows which shops are low on stock</li>
+      <li><strong>Draft</strong> — the agent drafts one bulk order with a fair split</li>
+      <li><strong>Approve</strong> — each owner approves only their own share</li>
+      <li><strong>Check</strong> — the spending mandate checks the cap, supplier and budget</li>
+      <li><strong>Escrow</strong> — money is locked until delivery is confirmed, then the supplier is paid</li>
+    </ol>
+    <p style="color:#f4b942;font-size:.9rem;margin-top:12px"><strong>Humans set the rules. The agent acts inside them. The ledger holds the money.</strong></p>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">In the app</h3>
+  <div class="card" style="margin-top:14px">
+    <ul style="list-style:none;display:grid;gap:6px;color:#cbd5e1;font-size:.9rem">
+      <li>▸ Dashboard</li>
+      <li>▸ Kasi AI Studio (English, Sepedi, isiZulu, Setswana, Afrikaans and more)</li>
+      <li>▸ Till</li>
+      <li>▸ Group orders with escrow</li>
+      <li>▸ The finance agent</li>
+      <li>▸ Wallet</li>
+      <li>▸ Spending mandates</li>
+      <li>▸ Disputes with evidence packs</li>
+      <li>▸ Hash-chained audit log</li>
+      <li>▸ Trust centre</li>
+      <li>▸ Human rules</li>
+      <li>▸ Supplier view</li>
+    </ul>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">Architecture</h3>
+  <div class="card" style="margin-top:14px">
+    <pre style="color:#cbd5e1;font-size:.85rem;line-height:1.6;overflow-x:auto">
+Spaza owners (multiple)  ──▶  Group order (fair split)
+   │                                     │
+   ▼                                     ▼
+Sales data ──▶ Detect low stock      Spending mandate (cap, supplier, budget)
+                                          │
+                                          ▼
+                                     Escrow ledger
+                                          │
+                                          ▼
+                                Delivery confirmed ──▶ Supplier paid
+
+AI agent: Kasi AI Studio (multi-language)
+Audit: hash-chained log · Disputes with evidence packs
+Trust: human rules · trust centre · supplier view
+    </pre>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">Demo status</h3>
+  <div class="card" style="margin-top:14px">
+    <p style="color:#cbd5e1;font-size:.92rem">The XRPL ledger, SMS codes and identity checks are simulated. Next: real testnet escrow, a licensed credit partner, and a pilot with 20–50 spaza shops.</p>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.4rem">Lessons learned</h3>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card"><h4>Humans stay in control</h4><p style="color:#cbd5e1;font-size:.9rem">The agent drafts an order but each owner approves only their own share — and the spending mandate checks the cap, supplier and budget before anything moves.</p></div>
+    <div class="card"><h4>Escrow changes the trust equation</h4><p style="color:#cbd5e1;font-size:.9rem">Locking money until delivery is confirmed protects both sides — the buyer from non-delivery and the supplier from non-payment.</p></div>
+    <div class="card"><h4>Multi-language matters in SA</h4><p style="color:#cbd5e1;font-size:.9rem">Kasi AI Studio supports English, Sepedi, isiZulu, Setswana, Afrikaans and more — because spaza owners are not all English-first.</p></div>
+    <div class="card"><h4>Auditability is a feature</h4><p style="color:#cbd5e1;font-size:.9rem">A hash-chained audit log plus evidence packs for disputes means every action can be traced — essential for financial trust.</p></div>
+  </div>
+
+  <div style="margin-top:36px;display:flex;gap:10px;flex-wrap:wrap">
+    <a class="btn btn-gold" href="https://kasiagentssquad.onrender.com" target="_blank" rel="noopener">Live demo ↗</a>
+    <a class="btn btn-ghost" href="https://youtu.be/sIxfYCZKyJc" target="_blank" rel="noopener">Watch demo video ↗</a>
+    <a class="btn btn-ghost" href="projects.html">← Back to all projects</a>
+  </div>
+</div></section>
+
+<footer><div class="container">© 2026 Kgodiso Johannes Lebese</div></footer>
+<script src="assets/app.js"></script>
+<script src="assets/api-bridge.js"></script>
+</body>
+</html>
