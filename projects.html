@@ -61,6 +61,10 @@
 
     <div class="proj"><div class="top"><div class="icon" style="background:#1e3a8a">🏆</div><h3>DevRift — Huawei Developer Competition</h3></div>
       <p class="desc">Huawei Developer Competition-winning project, recognised for technical execution and audience impact. Winner + People's Choice Award.</p>
+      
+      <div class="proj-gallery">
+        <img src="assets/img/projects/kasibusket-01-login.png" alt="DevRIFT Spaza Shop System — Huawei Developer Competition winner" loading="lazy">
+      </div>
       <div class="meta"><span class="badge">Winner</span><span class="badge">People's Choice</span></div>
     </div>
 
@@ -82,13 +86,45 @@
 
     <div class="proj"><div class="top"><div class="icon" style="background:#065f46">🛒</div><h3>KasiBusket</h3></div>
       <p class="desc">Digital trading platform for township spaza shops — inventory, orders, payments and delivery in one app. Top 100 BRICS Entrepreneurs winner and Huawei Code4Mzansi People's Choice.</p>
+      
+      <div class="proj-gallery">
+        <img src="assets/img/projects/kasibusket-01-login.png" alt="DevRIFT's Spaza Shop System — login" loading="lazy">
+        <img src="assets/img/projects/kasibusket-02-owner-login.png" alt="DevRIFT's Spaza Shop System — owner login" loading="lazy">
+      </div>
       <div class="meta"><span class="badge">Top 100 BRICS</span><span class="badge">People's Choice</span><span class="badge">React</span><span class="badge">SQL</span></div>
     </div>
 
-    <div class="proj"><div class="top"><div class="icon" style="background:#4c1d95">💧</div><h3>Hlokomela AI</h3></div>
-      <p class="desc">Predictive water-leak monitoring REST API combining simulated IoT sensor data with community reports to prioritise leaks — featured in BYU Management Society Asia Pacific Business Plan Competition 2026 (Team VoltIQ).</p>
-      <div class="meta"><span class="badge">Java 17</span><span class="badge">Spring Boot</span><span class="badge">JPA</span><span class="badge">JWT</span></div>
-      <div class="link"><a href="assets/docs/Hlokomela_AI_Business_Plan.pptx" target="_blank" rel="noopener">View business plan →</a></div>
+    <div class="proj">
+      <div class="top">
+        <div class="icon" style="background:#0e7490">💧</div>
+        <h3>Hlokomela AI — Predictive Water-Leak Monitoring</h3>
+      </div>
+      <p class="desc"><strong>Turning water infrastructure data into faster action — before leaks become major failures.</strong> Hlokomela AI is an AI-powered predictive water monitoring and community response platform designed for South African municipal water networks. It combines simulated IoT telemetry from ESP32 flow sensors with crowdsourced community reports through a lightweight Community App to identify abnormal water patterns, assess potential infrastructure failures, and prioritise incidents for action.</p>
+      <div class="proj-gallery">
+        <img src="assets/img/projects/hlokomela-03-home.png" alt="Hlokomela AI — home" loading="lazy">
+        <img src="assets/img/projects/hlokomela-04-how-it-works.png" alt="Hlokomela AI — How it works" loading="lazy">
+        <img src="assets/img/projects/hlokomela-02-live-sensor.png" alt="Hlokomela AI — Live sensor feed" loading="lazy">
+        <img src="assets/img/projects/hlokomela-01-access.png" alt="Hlokomela AI — Role picker" loading="lazy">
+      </div>
+      <p class="desc"><strong>Why it is different:</strong> Unlike solutions that monitor infrastructure or collect community reports in isolation, Hlokomela AI brings IoT sensing, AI-driven risk analysis and community intelligence into one connected ecosystem — enabling municipalities to move from reactive maintenance to proactive, data-driven resource management, helping reduce water loss, improve response times and support more sustainable communities.</p>
+      <p class="desc"><strong>Secure AI provider setup:</strong> the live assistant uses an OpenAI-compatible provider through the Java backend. The API key is never sent to the browser and is supplied through the deployment secret store or process environment (<code>AI_PROVIDER_ENABLED</code>, <code>AI_PROVIDER_API_KEY</code>, <code>AI_PROVIDER_BASE_URL</code>, <code>AI_PROVIDER_MODEL</code>). If the provider is disabled or unavailable, the assistant falls back to a safe local response. Never commit the key, put it in HTML/JavaScript, or paste it into issue trackers or screenshots.</p>
+      <p class="desc"><strong>🌍 Vision:</strong> to help communities and municipalities care for critical water infrastructure before small warnings become major failures. <em>Hlokomela</em> means “to care for”.</p>
+      <div class="meta">
+        <span class="badge">Java 17</span>
+        <span class="badge">Spring Boot</span>
+        <span class="badge">JPA</span>
+        <span class="badge">JWT</span>
+        <span class="badge">IoT / ESP32</span>
+        <span class="badge">MQTT over WebSockets</span>
+        <span class="badge">AI provider (OpenAI-compatible)</span>
+        <span class="badge">Community reports</span>
+        <span class="badge">BYU Asia Pacific 2026 — Team VoltIQ</span>
+      </div>
+      <div class="link">
+        <a href="https://hlokomela-ai.vercel.app/" target="_blank" rel="noopener">Live demo ↗</a> ·
+        <a href="https://hlokomela-ai.vercel.app/iot-dashboard.html" target="_blank" rel="noopener">IoT dashboard ↗</a> ·
+        <a href="assets/docs/Hlokomela_AI_Business_Plan.pptx" target="_blank" rel="noopener">Business plan →</a>
+      </div>
     </div>
 
     <div class="proj"><div class="top"><div class="icon" style="background:#b45309">⚡</div><h3>Blackout Brain</h3></div>
@@ -116,6 +152,9 @@
 
 <footer><div class="container">© 2026 Kgodiso Johannes Lebese</div></footer>
 <script src="assets/app.js"></script>  <script src="assets/api-bridge.js"></script></body></html>
+
+
+
 
 
 
