@@ -1,0 +1,60 @@
+openapi: 3.0.3
+info:
+  title: Kgodiso Johannes Lebese - Portfolio API
+  description: Concrete Node.js + Express + PostgreSQL REST API backing the portfolio.
+  version: 1.0.0
+servers:
+  - url: https://portfolio-sandy-one-joald0va1t.vercel.app
+paths:
+  /api/health:
+    get:
+      summary: Service and database health
+      responses:
+        '200':
+          description: Concrete Node.js + Express + PostgreSQL REST API backing the portfolio.
+          content:
+            application/json:
+              example: { status: UP, service: portfolio-api, database: connected }
+  /api/profile:
+    get:
+      summary: Profile
+      responses:
+        '200':
+          description: Concrete Node.js + Express + PostgreSQL REST API backing the portfolio.
+  /api/skills:
+    get:
+      summary: Skills grouped by category
+      responses:
+        '200':
+          description: Concrete Node.js + Express + PostgreSQL REST API backing the portfolio.
+  /api/projects:
+    get:
+      summary: Projects with tech stacks and links
+      responses:
+        '200':
+          description: Concrete Node.js + Express + PostgreSQL REST API backing the portfolio.
+  /api/experience:
+    get:
+      summary: Experience timeline
+      responses:
+        '200':
+          description: Concrete Node.js + Express + PostgreSQL REST API backing the portfolio.
+  /api/certifications:
+    get:
+      summary: Certifications
+      responses:
+        '200':
+          description: Concrete Node.js + Express + PostgreSQL REST API backing the portfolio.
+  /api/awards:
+    get:
+      summary: Awards
+      responses:
+        '200':
+          description: Concrete Node.js + Express + PostgreSQL REST API backing the portfolio.
+  /api/education:
+    get:
+      summary: Education
+      responses:
+        '200':
+          description: Concrete Node.js + Express + PostgreSQL REST API backing the portfolio.
+

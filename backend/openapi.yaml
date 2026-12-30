@@ -1,10 +1,10 @@
-﻿openapi: 3.0.3
+openapi: 3.0.3
 info:
-  title: Kgodiso Johannes Lebese — Portfolio API
+  title: Kgodiso Johannes Lebese ? Portfolio API
   description: Concrete Node.js + Express + PostgreSQL REST API backing the portfolio.
   version: 1.0.0
 servers:
-  - url: http://localhost:8090
+  - url: https://portfolio-sandy-one-joald0va1t.vercel.app
 paths:
   /api/health:
     get:
@@ -57,3 +57,4 @@ paths:
       responses:
         '200':
           description: OK
+
